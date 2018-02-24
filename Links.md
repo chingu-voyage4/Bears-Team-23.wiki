@@ -1,1 +1,1 @@
-Our Waffle.io page - https://waffle.io/chingu-voyage4/Bears-Team-23
+- Our <a href="https://waffle.io/chingu-voyage4/Bears-Team-23" target="_blank">Waffle.io</a> page.
