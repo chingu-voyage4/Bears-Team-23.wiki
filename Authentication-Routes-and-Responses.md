@@ -43,3 +43,11 @@ passport redirects to root (```/```) after twitter callback response
    displayname: "Guest"
  }
 ```
+
+# Logging Out
+
+**route** : ```/logout```
+
+**Expected response**: 
+
+passport redirects to root (```/```) after logging out
