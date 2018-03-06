@@ -5,3 +5,5 @@
 - We used <a href = "http://getbem.com/" target = "_blank">BEM</a> as the naming convention on the first page.
 
 - <a href = "https://medium.freecodecamp.org/how-to-make-create-react-app-work-with-a-node-backend-api-7c5c48acb1b0" target = "_blank">How to</a> set up a backend with create-react-app.
+
+- <a href = "https://help.github.com/articles/checking-out-pull-requests-locally/" target="_blank">How to</a> check out pull requests locally.
