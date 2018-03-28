@@ -1,6 +1,6 @@
 **1. Set up**
 
-Follow instructions below to download Heroku CLI and setup login
+If you haven't done so already, follow instructions below to download Heroku CLI and setup login
 
 https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
 
