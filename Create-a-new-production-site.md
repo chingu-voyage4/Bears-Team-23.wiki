@@ -15,7 +15,7 @@ https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
 **3. Create App and Deploy to Heroku**
 1. create the app-
 `heroku create <app name>`
-2. set all server side .env variables-
+2. set all (server & client) .env variables-
 `heroku config:set <key=val> <key=val> ....`
 3. test and see all .env variables are successfully created-
 `heroku config`
