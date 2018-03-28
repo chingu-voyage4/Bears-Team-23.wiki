@@ -7,3 +7,5 @@
 - <a href = "https://medium.freecodecamp.org/how-to-make-create-react-app-work-with-a-node-backend-api-7c5c48acb1b0" target = "_blank">How to</a> set up a backend with create-react-app.
 
 - <a href = "https://help.github.com/articles/checking-out-pull-requests-locally/" target="_blank">How to</a> check out pull requests locally.
+
+- [Satandard Git Work Flow](https://gist.github.com/Chaser324/ce0505fbed06b947d962) GitHub Standard Fork & Pull Request Workflow
