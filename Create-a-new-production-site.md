@@ -12,7 +12,7 @@ https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
 * `git add .`
 * `git commit -m "remove .lock"`
 
-**3. Create App and Deploy on Heroku**
+**3. Create App and Deploy to Heroku**
 * create the app
 
 `heroku create <app name>`
