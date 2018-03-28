@@ -8,4 +8,4 @@
 
 - <a href = "https://help.github.com/articles/checking-out-pull-requests-locally/" target="_blank">How to</a> check out pull requests locally.
 
-- [Satandard Git Work Flow](https://gist.github.com/Chaser324/ce0505fbed06b947d962) GitHub Standard Fork & Pull Request Workflow
+- [Standard Git Work Flow](https://gist.github.com/Chaser324/ce0505fbed06b947d962) GitHub Standard Fork & Pull Request Workflow
