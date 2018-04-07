@@ -40,6 +40,8 @@ Cd into the client folder and run
 
 This runs all of the available tests and provides pass/fail output with error messages and assert messages.
 
+**To run the tests a subsequent time, enter 'a' and all the tests will be run.**
+
 Tests will run every time changes are saved.
 
 To stop the test runner, just enter "q."
