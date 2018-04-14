@@ -1,14 +1,14 @@
 # Sign In
-**route** : ```/auth/twitter```
+**route** : ```/auth/twitter``` or  ```/auth/google```
 
 **Expected response**: 
 
-passport redirects to root (```/```) after twitter callback response 
+passport redirects to root (```/```) after twitter/google callback response 
 
 
 # Authentication check
 
-**route** : ```/profile```
+**route** : ```/api/profile```
 
 **Expected response (JSON)**: 
 ### if authenticated
@@ -16,8 +16,9 @@ passport redirects to root (```/```) after twitter callback response
  {
    authenticated: true,
    userip: ip address,
-   username: Twitter Username,
-   displayname: Twitter Display Name
+   username: Twitter Username or Google ID,
+   displayname: Twitter or Google Display Name,
+   authService: Twitter or Google
  }
 ```
 ### if not authenticated
@@ -26,13 +27,14 @@ passport redirects to root (```/```) after twitter callback response
    authenticated: false,
    userip: ip address,
    username: null,
-   displayname: null
+   displayname: null,
+   authService: null
  }
 ```
 
 # Guest user
 
-**route** : ```/guest```
+**route** : ```/api/guest```
 
 **Expected response (JSON)**:
 ```
@@ -40,13 +42,14 @@ passport redirects to root (```/```) after twitter callback response
    authenticated: false,
    userip: ip address,
    username: "Guest",
-   displayname: "Guest"
+   displayname: "Guest",
+   authService: null
  }
 ```
 
 # Logging Out
 
-**route** : ```/logout```
+**route** : ```/auth/logout```
 
 **Expected response**: 
 
